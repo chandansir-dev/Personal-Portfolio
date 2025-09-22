@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /signup.html
+Disallow: /downloadfile/bittu cv.pdf

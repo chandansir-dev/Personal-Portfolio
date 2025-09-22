@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Love Message</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden; /* Prevent scrollbars */
+        }
+        .love-message {
+            font-size: 3em;
+            color: #e63946;
+            animation: fadeIn 2s ease-in-out infinite alternate;
+            position: relative; /* Position relative for z-index */
+            z-index: 2; /* Ensure the text is above hearts */
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        .heart {
+            position: absolute;
+            bottom: -50px; /* Start below the screen */
+            width: 50px;
+            height: 50px;
+            background-color: #ff6f61;
+            clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+            animation: float 6s linear infinite; /* Float animation */
+            transform: scale(0.8);
+        }
+
+        @keyframes float {
+            0% {
+                bottom: -50px; /* Start below */
+                transform: translateX(0) scale(1);
+            }
+            50% {
+                transform: translateX(20px) scale(1.1); /* Slightly float to the right */
+            }
+            100% {
+                bottom: 100%; /* End at the top */
+                transform: translateX(-20px) scale(0.8); /* Float to the left */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="love-message">I Love You To</div>
+    <div class="heart" style="left: 10%; animation-delay: 0s;">❤️</div>
+    <div class="heart" style="left: 40%; animation-delay: 1s;">❤️</div>
+    <div class="heart" style="left: 70%; animation-delay: 2s;">❤️</div>
+
+</body>
+</html>

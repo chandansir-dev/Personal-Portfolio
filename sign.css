@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ccc;
+}
+.container{
+    max-width: 900px;
+    margin: 0 auto;
+}
+.apply_box{
+    max-width: 600px;
+    padding: 20px;
+    background-color: white;
+    margin: 0 auto;
+    margin-top: 25px;
+    box-shadow: 4px 3px 5px rgba(1, 1,  1 ,0. 1);
+    border-radius:10px ;
+}
+.tillte_small{
+    font-size: 20px;
+  
+}
+.form_conatiner{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+.form_control{
+    display: flex;
+    flex-direction: column;
+}
+label{
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+input , select , textarea{
+    padding: 6px  10px;
+    border: 1px solid #ccc;
+    border-radius: 4px ;
+    font-size: 15px;
+}
+input:focus{
+    outline-color:rgb(38, 220, 186) ;
+}
+.button_container{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+button{background-color: blue;
+    border: transparent solid 2px;
+    padding: 10px;
+    border-radius: 8px;
+    color:#fff;
+    transition: 0.3s ease-out;
+}
+button:hover{
+background-color: gray;
+border: 2px solid rgb(68, 204, 238);
+color: #000;
+cursor: pointer;
+transition: 0.3s ease-in;
+}
+.textarea_address{
+    grid-column: 1 /span 2;
+}
+.textarea_address textarea{
+    width: 100%;
+}
+@media(max-width:460px){
+    .textarea_address{
+        grid-column: 1 /span 1;
+    }
+}

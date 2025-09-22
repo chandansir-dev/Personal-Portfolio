@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do You Love Me?</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-image: url('https://cdn.pixabay.com/photo/2014/07/21/03/53/digital-art-398342_1280.png');
+            background-size: cover;
+            background-position: center;
+            color: white; /* Text color */
+        }
+        h1 {
+            margin-bottom: 30px;
+            font-size: 48px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8); /* Text shadow for depth */
+        }
+        button {
+            padding: 15px 30px;
+            margin: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            border: none; /* Remove default border */
+            border-radius: 10px; /* Rounded corners */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Shadow for depth */
+            transition: transform 0.2s; /* Smooth transitions */
+        }
+        #yesButton {
+            background-color: #28a745; /* Green color for Yes button */
+            color: white; /* Text color */
+        }
+        #yesButton:hover {
+            background-color: #218838; /* Darker green on hover */
+            transform: translateY(-2px); /* Lift effect on hover */
+        }
+        #yesButton:active {
+            transform: translateY(1px); /* Slight depression effect on click */
+        }
+        #noButton {
+            background: linear-gradient(135deg, #ff6b6b, #ff7f50); /* Gradient background for No button */
+            color: white; /* Text color */
+        }
+        #noButton:hover {
+            background: linear-gradient(135deg, #ff7f50, #ff6b6b); /* Reverse gradient on hover */
+            transform: translateY(-2px); /* Lift effect on hover */
+        }
+        #noButton:active {
+            transform: translateY(1px); /* Slight depression effect on click */
+        }
+    </style>
+</head>
+<body>
+    <h1>Do you love me?</h1>
+    <button id="yesButton">Yes</button>
+    <button id="noButton">No</button>
+
+    <script>
+        document.getElementById('noButton').addEventListener('click', function() {
+            const yesButton = document.getElementById('yesButton');
+            const noButton = document.getElementById('noButton');
+
+            // Swap buttons
+            if (yesButton.style.order === '1') {
+                yesButton.style.order = '0';
+                noButton.style.order = '1';
+            } else {
+                yesButton.style.order = '1';
+                noButton.style.order = '0';
+            }
+        });
+
+        document.getElementById('yesButton').addEventListener('click', function() {
+            window.location.href = 'https://byte-2w0i.onrender.com/purposeAccept.html'; // Replace with your desired URL
+        });
+    </script>
+</body>
+</html>
